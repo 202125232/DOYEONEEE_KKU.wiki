@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/112944772/198911684-c43e950d-16e4-4a32-8d5d-12f03081d6dc.png)
 
 2. 데이터 재투영 (데이터변경x)
-![image](https://user-images.githubusercontent.com/112944772/198911777-60d2cd29-c099-4b66-b51a-f9a446782bf1.png)
+![image](https://user-images.githubusercontent.com/112944772/198912259-d9761158-8d97-4cc5-8e8f-fab628efdbfe.png)
 
 3. hotel값 추출 (extract by attrbitue)
 ![image](https://user-images.githubusercontent.com/112944772/198911822-df38b078-21ca-4bde-acb0-65c7f27a5530.png)
